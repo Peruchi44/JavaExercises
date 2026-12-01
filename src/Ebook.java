@@ -1,15 +1,10 @@
-public class Ebook extends Livro {
+public class Ebook extends Livro implements Promocional {
 
 //    private String nome;
 //    private String descricao;
 //    private double valor;
 //    private Autor autor;
     private String waterMark;
-
-    @Override
-    public boolean aplicandoDescontoDe(double porcentagem) {
-            return false;
-    }
 
     public Ebook(Autor autor) {
         super (autor);

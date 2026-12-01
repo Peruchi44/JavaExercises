@@ -10,8 +10,6 @@ public abstract class Livro implements Produto{
         this.autor = autor;
     }
 
-    public abstract boolean aplicandoDescontoDe(double porcentagem);
-
     public double getValor() {
         return valor;
     }
