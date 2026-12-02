@@ -7,7 +7,7 @@
 //        autor.setEmail("rodrigo.turini@caelum.com.br");
 //        autor.setCpf("123.456.789.10");
 //
-//        Livro livro = new Livro(autor);
+//        br.com.casadocodigo.livraria.produtos.Livro livro = new br.com.casadocodigo.livraria.produtos.Livro(autor);
 //        livro.setNome("Java 8 Prático");
 //        livro.setDescricao("Novos recursos da linguagem");
 //        livro.setValor(59.90);
@@ -19,7 +19,7 @@
 //        outroAutor.setEmail("paulo.silveira@caelum.com.br");
 //        outroAutor.setCpf("123.456.789.10");
 //
-//        Livro outroLivro = new Livro(outroAutor);
+//        br.com.casadocodigo.livraria.produtos.Livro outroLivro = new br.com.casadocodigo.livraria.produtos.Livro(outroAutor);
 //        outroLivro.setNome("Lógica de Programação");
 //        outroLivro.setDescricao("Crie seus primeiros programas");
 //        outroLivro.setValor(59.90);

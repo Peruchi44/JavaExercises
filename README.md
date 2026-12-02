@@ -30,7 +30,7 @@ Principais entidades e contratos modelados no projeto:
 | `Promocional` | Interface | Define a capacidade de aplicar descontos percentuais |
 | `Livro` | Classe Abstrata | Estrutura comum de livros (nome, descrição, valor, ISBN, autor) |
 | `LivroFisico` / `Ebook` / `MiniLivro` | Classes | Especializações de `Livro` com regras próprias de taxa e desconto |
-| `Revista` | Classe | Produto alternativo que implementa `Produto` e `Promocional` |
+| `Revista` | Classe | br.com.casadocodigo.livraria.produtos.Produto alternativo que implementa `Produto` e `Promocional` |
 | `Autor` / `Editora` | Classes | Entidades associadas aos produtos por composição |
 | `CarrinhoDeCompras` | Classe | Gerencia a coleção de produtos adicionados e soma o valor total |
 

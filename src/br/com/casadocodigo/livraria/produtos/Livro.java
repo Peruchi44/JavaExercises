@@ -1,6 +1,8 @@
+package br.com.casadocodigo.livraria.produtos;
+
 import br.com.casadocodigo.livraria.Autor;
 
-public abstract class Livro implements Produto{
+public abstract class Livro implements Produto {
 
     private String nome;
     private String descricao;
@@ -55,7 +57,7 @@ public abstract class Livro implements Produto{
         if (porcentagem > 0.3) {
             return false;
         }
-        System.out.println("aplicando desconto no Livro");
+        System.out.println("aplicando desconto no br.com.casadocodigo.livraria.produtos.Livro");
         double desconto = this.getValor() * porcentagem;
         this.setValor(this.getValor() - desconto);
         return true;

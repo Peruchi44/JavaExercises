@@ -1,3 +1,5 @@
+package br.com.casadocodigo.livraria.produtos;
+
 import br.com.casadocodigo.livraria.Autor;
 
 public class Ebook extends Livro implements Promocional {
@@ -25,7 +27,7 @@ public class Ebook extends Livro implements Promocional {
         if (porcentagem > 0.15) {
             return false;
         }
-        System.out.println("aplicando desconto no Ebook");
+        System.out.println("aplicando desconto no br.com.casadocodigo.livraria.produtos.Ebook");
         return super.aplicaDescontoDe(porcentagem);
     }
 }

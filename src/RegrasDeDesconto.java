@@ -1,4 +1,5 @@
 import br.com.casadocodigo.livraria.Autor;
+import br.com.casadocodigo.livraria.produtos.Livro;
 
 public class RegrasDeDesconto {
 
