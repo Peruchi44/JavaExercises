@@ -1,9 +1,11 @@
+import br.com.casadocodigo.livraria.Autor;
+
 public class Ebook extends Livro implements Promocional {
 
 //    private String nome;
 //    private String descricao;
 //    private double valor;
-//    private Autor autor;
+//    private br.com.casadocodigo.livraria.Autor autor;
     private String waterMark;
 
     public Ebook(Autor autor) {

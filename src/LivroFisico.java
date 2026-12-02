@@ -1,3 +1,5 @@
+import br.com.casadocodigo.livraria.Autor;
+
 public class LivroFisico  extends Livro implements Promocional {
 
     public LivroFisico(Autor autor){

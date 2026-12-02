@@ -1,3 +1,5 @@
+import br.com.casadocodigo.livraria.Editora;
+
 public class Revista implements Produto, Promocional {
 
     private String nome;

@@ -1,3 +1,5 @@
+import br.com.casadocodigo.livraria.Autor;
+
 public abstract class Livro implements Produto{
 
     private String nome;
@@ -46,7 +48,7 @@ public abstract class Livro implements Produto{
         System.out.println("Nome: " + getNome());
         System.out.println("Descrição: " + getDescricao());
         System.out.println("Valor: " + getValor());
-        System.out.println("Autor: " + getAutor());
+        System.out.println("br.com.casadocodigo.livraria.Autor: " + getAutor());
     }
 
     public boolean aplicaDescontoDe(double porcentagem) {

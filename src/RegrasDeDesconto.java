@@ -1,3 +1,5 @@
+import br.com.casadocodigo.livraria.Autor;
+
 public class RegrasDeDesconto {
 
     public static void main(String[] args) {

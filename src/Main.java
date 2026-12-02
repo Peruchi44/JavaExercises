@@ -2,7 +2,7 @@
 //
 //    public static void main(String[] args) {
 //
-//        Autor autor = new Autor();
+//        br.com.casadocodigo.livraria.Autor autor = new br.com.casadocodigo.livraria.Autor();
 //        autor.setNome("Rodrigo Turini");
 //        autor.setEmail("rodrigo.turini@caelum.com.br");
 //        autor.setCpf("123.456.789.10");
@@ -14,7 +14,7 @@
 //
 //        livro.mostrarDetalhes();
 //
-//        Autor outroAutor = new Autor();
+//        br.com.casadocodigo.livraria.Autor outroAutor = new br.com.casadocodigo.livraria.Autor();
 //        outroAutor.setNome("Paulo Silveira");
 //        outroAutor.setEmail("paulo.silveira@caelum.com.br");
 //        outroAutor.setCpf("123.456.789.10");

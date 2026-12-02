@@ -1,3 +1,5 @@
+import br.com.casadocodigo.livraria.Autor;
+
 public class RegistroDeVendas {
 
     public static void main(String[] args) {
