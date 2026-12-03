@@ -15,7 +15,8 @@ public class RegistroDeVendas {
         fisico.setNome("Test-Driven Development");
         fisico.setValor(59.90);
 
-        Ebook ebook = new Ebook(autor);
+        Ebook ebook1 = new Ebook(autor);
+        Ebook ebook = ebook1;
         ebook.setNome("Test-Driven Development");
         ebook.setValor(29.90);
 

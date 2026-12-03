@@ -32,4 +32,7 @@ public class Autor {
         this.cpf = cpf;
     }
 
+    public void mostrarDetalhes() {
+        
+    }
 }

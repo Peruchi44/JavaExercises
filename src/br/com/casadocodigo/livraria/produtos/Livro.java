@@ -47,11 +47,21 @@ public abstract class Livro implements Produto {
     }
 
     public void mostrarDetalhes() {
-        System.out.println("Nome: " + getNome());
-        System.out.println("Descrição: " + getDescricao());
-        System.out.println("Valor: " + getValor());
-        System.out.println("br.com.casadocodigo.livraria.Autor: " + getAutor());
+        System.out.println("Mostrando detalhes do livro ");
+        System.out.println("Nome: " + nome);
+        System.out.println("Descrição: " + descricao);
+        System.out.println("Valor: " + valor);
+
+        if (this.temAutor()) {
+            autor.mostrarDetalhes();
+        }
+        System.out.println("--");
     }
+
+    private boolean temAutor() {
+        return autor != null;
+    }
+
 
     public boolean aplicaDescontoDe(double porcentagem) {
         if (porcentagem > 0.3) {
